@@ -2,7 +2,7 @@
 
 **Verbo:** GET
 
-**Url: ** https://viacep.com.br/ws/01001000/json/
+**Url:** https://viacep.com.br/ws/01001000/json/
 
 **Response:**
 
